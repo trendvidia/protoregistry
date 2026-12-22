@@ -12,7 +12,7 @@ require (
 	github.com/trendvidia/protocompile v0.38.1
 	github.com/trendvidia/protos v0.1.4
 	github.com/trendvidia/protowire-go v1.17.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )
 
